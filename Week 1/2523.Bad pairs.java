@@ -1,4 +1,4 @@
-lass Solution {
+class Solution {
     public long countBadPairs(int[] nums)
     {
           HashMap<Integer, Integer> map = new HashMap<>();
