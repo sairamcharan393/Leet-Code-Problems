@@ -1,4 +1,4 @@
-lass Solution {
+class Solution {
     public List<Integer> majorityElement(int[] nums)
     {
         HashMap<Integer, Integer> map = new HashMap<>();
